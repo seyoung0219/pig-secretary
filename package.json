@@ -1,0 +1,8 @@
+{
+  "name": "pig-secretary",
+  "version": "0.1.0",
+  "private": true,
+  "description": "돼지 비서 - 내 돈은 내 비서가 지킨다",
+  "scripts": { "start": "node server.js", "mock": "MOCK=1 node server.js" },
+  "engines": { "node": ">=18" }
+}
